@@ -79,3 +79,5 @@ The Instagram export was independently reopened:
 ## Supplemental SMS batch imported
 
 A further 20 SMS source exports were added as separate files under `Conversations/Unidentified/`, retaining each original export filename in the Markdown header and preserving the original timestamped message lines. This batch deliberately leaves identity unresolved, including group conversations and phone-number-only sources. Duplicate export names retain distinct suffixes. These 20 files are a partial import only; the remaining SMS source exports still need to be transferred and checked, and these abbreviated small-file imports have not yet undergone a full byte-for-byte source comparison.
+
+A second supplemental SMS batch of 10 source files was imported under `Unidentified/` (20 additional SMS sources imported across the two supplemental batches so far). These files preserve the source export filenames and timestamped message lines; identity assignments were intentionally withheld. The full 158-file SMS archive is still not completely transferred.
