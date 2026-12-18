@@ -283,3 +283,20 @@ Further original SMS exports have been added:
 - `Momma Lisa/SMS_Momma Lisa.txt.md`.
 
 After these additions and duplicate cleanup, the latest tree audit reports **228 files** under `Conversations/`: 159 Instagram-prefixed and 66 SMS-prefixed. This includes one Ella Instagram continuation and three SMS continuation files. The original-source counts are therefore **158 Instagram and 63 SMS**, leaving **88 Instagram and 95 SMS** of the archive totals still to reconcile/import. These are tree-based counts; full content-level comparison remains outstanding.
+
+
+## Latest reconciliation pass — 2026-12-17 23:25 MT
+
+- Consolidated the Kaylee and Sarah user-provided continuations into their canonical person-level SMS files and removed the separate continuation-only files. **Important:** those canonical files still contain only the supplied newer messages; the corresponding original SMS exports have not yet been merged into them.
+- Kept Emily's user-provided conversation update unassigned to a platform; it must not be guessed to be SMS or Instagram.
+- Audited three old Unidentified number files against their named contact files. Removed the Morgan duplicate only after checking the contents. Brandon and Kristina's unidentified-number files did not match the named files closely enough to delete safely, so both are retained for review.
+- Latest live tree count: **228 files** in `Conversations/`, comprising **159 Instagram-prefixed** and **66 SMS-prefixed** files, plus three non-prefixed review/status documents. Of these, the tree contains **158 Instagram original-export records and 63 SMS original-export records** by the current naming classification; continuation files and duplicates mean these are not yet a validated unique-contact completion count.
+- Archive inventory independently confirms **246 Instagram conversation folders and 158 SMS text exports**. The repository is **not complete**. Filename totals alone are insufficient; each archive entry still needs exact source-to-file reconciliation and identity matching.
+
+### Remaining execution sequence
+
+1. Reconcile all 158 SMS export filenames against existing person/source files; append each full original transcript into the corresponding canonical file instead of creating separate continuation files.
+2. Resolve group SMS exports without splitting messages away from their actual shared thread; retain original phone/account identifiers in the source filename.
+3. Reconcile all 246 Instagram conversation folders against the 159 existing Instagram records, importing missing threads in batches and preserving each account ID.
+4. Merge verified cross-platform identities into one person folder while keeping each account/number as its own source file. Do not merge first-name-only or shared-number identities without evidence.
+5. Run a final duplicate, extension/platform, timestamp-order, and source-coverage audit; only then mark complete.
