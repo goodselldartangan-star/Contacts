@@ -181,3 +181,20 @@ The package is available in the ChatGPT conversation as `Conversations_reorganiz
 **Live GitHub state remains unmodified by this package build.** A fresh tree audit found 213 files under `Conversations/` (163 Instagram-labelled, 48 SMS-labelled, and 5 manual-update files). The bulk package cannot be transferred into GitHub through the currently available GitHub connector operations in this session, and direct git network access is unavailable. Therefore the five old manual-update files and the old platform placement in the live tree are not yet corrected. The validated package is ready for import, but the GitHub repository itself is not yet complete.
 
 The earlier status text that said the package contained copied original ZIP contents under `_Original_Exports/` is incorrect for this build; no binary assets are embedded in this package. Original archive paths and link references are retained instead.
+
+
+## Source-folder and platform-label correction applied (2026-12-17)
+
+A Git tree commit relocated the five user-provided continuation records into their corresponding named-person folders and removed the incorrect generic `Instagram_manual_updates.md` paths. The original blobs were preserved exactly:
+
+- Tiffany: `SMS_Tiffany_user_provided_continuation.md`
+- Kaylee: `SMS_Kaylee_user_provided_continuation.md`
+- Sarah: `SMS_Sarah_user_provided_continuation.md`
+- Emily: `UserProvided_Update_platform_unverified.md` (platform intentionally not guessed)
+- Ella Brown: `Instagram_ellabrown_982698032464250_user_provided_continuation.md`
+
+The continuation records remain separate source records inside each person's folder; they do not overwrite the historical exports. This follows the identity-review rule to preserve source provenance and the user's requirement that a person's sources belong under one person folder.
+
+The live tree has 213 files under `Conversations/` at the time of the correction. It still does **not** contain the full 404-source archive conversion. In particular, the original SMS exports `Tiffany.txt`, `Kaylee.txt`, `Sarah.txt`, and `Emily.txt` are present in the supplied `message.zip` but absent from the current GitHub tree. `Emily-1.txt` is a separate export and remains unidentified; do not merge it with `Emily.txt` on display name alone.
+
+The next import must add the missing original SMS transcripts to the corresponding named folders, then continue reconciling all 246 Instagram and 158 SMS exports by stable source identifier and original filename. Do not claim full import, content validation, or attachment preservation until the complete source set is present and compared.
