@@ -2,34 +2,55 @@
 
 Updated: 2026-12-17
 
-## Source archive totals
+## Original source archives
 
-The supplied exports contain:
-- 246 Instagram conversation exports.
-- 158 SMS conversation exports.
-- 5 newer user-provided conversation updates (Tiffany, Kaylee, Sarah, Emily, Ella).
+The supplied source exports contain:
+- 246 Instagram conversation exports (206 inbox and 40 message requests).
+- 158 SMS text exports.
+- 5 newer user-provided conversation updates: Tiffany, Kaylee, Sarah, Emily, and Ella.
 
-A complete source-preserving ZIP archive was generated separately. It contains all 409 source/update transcripts, a README, and an inventory. It preserves each original Instagram account ID or SMS export filename as its own source folder. All 65 Instagram conversations exported with the display name "Instagram User" are grouped under a dedicated comparison folder in that archive.
+These are source counts, not counts of files currently in GitHub. The original ZIPs remain the authoritative source for exact message text, ordering, timestamps, and attachments.
 
-## Current GitHub repository transfer
+## Current GitHub inventory
 
-The repository currently contains:
-- 158 Instagram transcript files.
+A fresh recursive tree check of `main` found 173 files under `Conversations/`:
+- 158 Instagram export transcript files.
 - 8 SMS transcript files.
-- 5 manual-update transcript files.
-- 1 identity review document.
+- 5 user-provided manual-update files.
+- 2 archive metadata/review files.
 
-That leaves 88 Instagram exports and 150 SMS exports still to transfer into GitHub. The full ZIP archive is complete, but the GitHub repository transfer is not yet complete.
+Therefore, based on source-export counts, the repository still needs:
+- 88 Instagram conversation exports.
+- 150 SMS text exports.
 
-## Identity confirmations
+The five user-provided updates are supplemental records and are not counted as original export transcripts. No claim is made here that the missing exports have been imported or that all existing transcripts have been compared byte-for-byte with their original source.
 
-- Duplicate Instagram display-name accounts explicitly confirmed by Dart are grouped under one person while retaining separate account folders.
-- Duplicate SMS exports with the same source contact/group name remain separate source folders under one person/group.
-- Emily is @emilymr0se.
-- Tiffany, Kaylee, Emily, and Ella's newer updates have been matched using message content and existing conversation context.
-- Sarah's newer update is confirmed by Dart to be the same person as SMS Sarah. It is stored at `Conversations/Sarah/ManualUpdate_ChatUpdate/messages.md`. The original SMS transcript still needs to be transferred to GitHub.
-- The precise Instagram account for Sarah is not confirmed; retain both Sarah Instagram account transcripts separately until message evidence can establish the correct one.
+## Required organization
 
-## Accuracy rules
+Use one person folder, with one file per distinct platform/account/phone/export source directly inside it:
 
-Do not merge source transcripts. Keep each account ID, phone number, or original export filename intact as a source folder. Use message contents and timestamps as evidence for identity matching, and leave uncertain matches unresolved.
+```
+Conversations/
+  Person Name/
+    Instagram_<account_id>.md
+    SMS_<phone_or_source_identifier>.md
+    OtherSource_<source_identifier>.md
+  Unidentified/
+    Instagram_<account_id>.md
+    SMS_<phone_or_source_identifier>.md
+```
+
+Do not add a nested platform or account folder. Preserve each source independently. For SMS exports without a phone number in the source, use a stable filename based on the original export filename, such as `SMS_Sara.txt.md` or a normalized equivalent, and record the original filename in the transcript header. Do not invent phone numbers.
+
+## Accuracy and identity rules
+
+- Treat the supplied ZIP exports as the source of truth. Preserve exact text, chronological order, timestamps, and attachment information available in the source.
+- Do not paraphrase, reconstruct missing messages, or silently omit non-text messages.
+- Keep distinct account IDs and SMS source exports as separate files even when they belong to the same person or group.
+- Match identities only when supported by direct confirmation or strong source evidence. Otherwise keep the source in `Unidentified/` and list it for review.
+- User-provided newer updates remain separate supplemental files; do not overwrite older export content with them.
+- Before marking a source verified, compare it with its original archive entry.
+
+## Current work status
+
+The folder/source-file layout is substantially established for the files already in GitHub, but the source transfer and full transcript audit are incomplete. The exact remaining counts above are derived from the archive totals minus the current repository inventory; individual missing source IDs still need a full path-by-path reconciliation.
