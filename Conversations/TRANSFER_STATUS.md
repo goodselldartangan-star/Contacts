@@ -228,3 +228,21 @@ The five continuation records are now located in person folders and have correct
 ### Execution boundary
 
 The source ZIPs are accessible in the current ChatGPT file workspace, but the available GitHub connector in this session does not provide a bulk transfer path from that local workspace. I have not claimed that the 198 missing original transcripts were imported. The repository checklist and counts are updated to reflect the live tree, not the previously generated local package.
+
+
+## Incremental batch work completed (2026-12-17)
+
+A direct SMS export batch was imported and committed:
+
+- `Conversations/Tiffany/SMS_Tiffany.txt.md` now contains the complete original `Tiffany.txt` export, including source timestamps and attachment references.
+- Tiffany's user-provided newer exchange was appended to the end of that same transcript under a clearly marked continuation heading. The separate duplicate continuation file was then removed.
+- Five SMS records whose source filenames exposed a clear contact name were moved from `Unidentified/` into named folders without changing their content: Adam, Karissa, Paul Saunders, Quentin Lowe, and Stephanie Haacke. Group conversation `Mama 🐻 Stephanie Haacke and 1 other` remains separate under Unidentified.
+
+A fresh live-tree count after these changes:
+
+- 158 original Instagram transcripts (159 Instagram-prefixed files including Ella's continuation).
+- 49 original SMS transcripts (51 SMS-prefixed files including Kaylee and Sarah supplemental continuation records).
+- 4 other records: Ella, Kaylee, Sarah, and Emily user-provided continuations are tracked separately; Tiffany's continuation is now merged into the SMS transcript.
+- 213 total files under `Conversations/`, including the two documentation files and the Emily neutral update record.
+
+Remaining from the full archive: **88 Instagram originals and 109 SMS originals**. The five named-contact moves do not change original source counts. The next batches must continue using the exact archive filenames and verify each transcript before marking it imported.
