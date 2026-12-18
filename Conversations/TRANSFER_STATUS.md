@@ -198,3 +198,33 @@ The continuation records remain separate source records inside each person's fol
 The live tree has 213 files under `Conversations/` at the time of the correction. It still does **not** contain the full 404-source archive conversion. In particular, the original SMS exports `Tiffany.txt`, `Kaylee.txt`, `Sarah.txt`, and `Emily.txt` are present in the supplied `message.zip` but absent from the current GitHub tree. `Emily-1.txt` is a separate export and remains unidentified; do not merge it with `Emily.txt` on display name alone.
 
 The next import must add the missing original SMS transcripts to the corresponding named folders, then continue reconciling all 246 Instagram and 158 SMS exports by stable source identifier and original filename. Do not claim full import, content validation, or attachment preservation until the complete source set is present and compared.
+
+
+## Active reconciliation checklist — verified live state (2026-12-17)
+
+A fresh recursive GitHub tree audit after the latest structural correction found **213 files** under `Conversations/`: **159 Instagram-prefixed files, 51 SMS-prefixed files, and 3 documentation files**. Of those source-labelled files, 1 Instagram file and 3 SMS files are supplemental continuations, not original archive exports. Therefore the current live tree contains **158 original Instagram transcripts and 48 original SMS transcripts**.
+
+| Work item | Required | Present as original source | Remaining |
+|---|---:|---:|---:|
+| Instagram exports | 246 | 158 | 88 |
+| SMS exports | 158 | 48 | 110 |
+| Original source transcripts | 404 | 206 | 198 |
+
+The five continuation records are now located in person folders and have corrected/neutral source labels. They are not counted as original archive transcripts. The live tree still does not contain the original SMS exports `Tiffany.txt`, `Kaylee.txt`, `Sarah.txt`, or `Emily.txt`; the source ZIP does contain them. `Emily-1.txt` is a distinct export and must remain separate unless stronger identity evidence is found.
+
+### Remaining work checklist
+
+- [ ] Import the 88 missing Instagram conversations, including message requests, using exact account IDs.
+- [ ] Import the 110 missing SMS exports, preserving each exact original ZIP filename as a stable identifier.
+- [ ] Add the missing original Tiffany, Kaylee, and Sarah SMS transcripts to their named folders; add Emily's original SMS only after matching the correct Emily identity. Keep Emily-1 separate and unidentified.
+- [ ] Append the Tiffany, Kaylee, and Sarah user-provided continuations to the matching SMS transcripts after importing them. Keep Emily's update platform-neutral until provenance is established. Keep Ella's continuation with the confirmed Ella Brown Instagram transcript.
+- [ ] Preserve the original historical transcript text unchanged; continuations must appear after the source content under a clearly marked supplemental section and must not receive invented timestamps.
+- [ ] Reconcile all 404 ZIP entries to repository files by exact Instagram account ID or original SMS export filename.
+- [ ] Perform content-level verification of every existing and newly imported transcript against its exact source archive entry.
+- [ ] Validate Instagram message order, sender attribution, timestamps, attachment references, and the 1,483 no-text blocks; do not drop the 888 empty structural blocks or 518 attachment-bearing no-text blocks.
+- [ ] Audit all source prefixes and folder placements. Keep group chats separate and do not merge uncertain identities.
+- [ ] Generate a concise unresolved-identity review list and only mark completion when every checklist item is either verified complete or explicitly documented as unresolved for user decision.
+
+### Execution boundary
+
+The source ZIPs are accessible in the current ChatGPT file workspace, but the available GitHub connector in this session does not provide a bulk transfer path from that local workspace. I have not claimed that the 198 missing original transcripts were imported. The repository checklist and counts are updated to reflect the live tree, not the previously generated local package.
