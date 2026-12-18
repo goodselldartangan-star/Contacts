@@ -88,3 +88,18 @@ The repository tree currently still lacks the original `Tiffany.txt`, `Kaylee.tx
 - [ ] Compare every repository transcript with its original ZIP entry; preserve raw lines, timestamp order, attachment references, and all non-text blocks.
 - [ ] Audit every filename's platform prefix and every person's folder assignment; keep group chats and ambiguous identities separate.
 - [ ] Produce a final unresolved-identity list for user review and update transfer counts only after verification.
+
+
+## Latest source-folder reconciliation (2026-12-17)
+
+Completed:
+- Imported the full original SMS export `Tiffany.txt` as `Tiffany/SMS_Tiffany.txt.md`.
+- Appended Tiffany's user-supplied updated exchange to that transcript as a dated-unknown continuation and removed the duplicate standalone update file.
+- Moved five existing SMS transcripts from `Unidentified/` into named contact folders where the source labels provide the corresponding person name: Adam, Karissa, Paul Saunders, Quentin Lowe, and Stephanie Haacke.
+- Kept the separate Stephanie Haacke group conversation under Unidentified because it includes another participant and should not be merged with the one-to-one transcript.
+
+Still unresolved:
+- `Emily.txt` versus `Emily-1.txt` and the Instagram Emily account: keep distinct until conversation-history evidence confirms a match. The newer Emily update remains platform-neutral.
+- `Sara.txt` versus the phone-number SMS export whose first message identifies the sender as Sara: do not merge based on first name alone.
+- Generic SMS labels such as Jessica, Joy, Sam, Matt, Kyle, Tyler, and Maty remain distinct until source-history matching establishes the actual person.
+- Numeric-only senders, unknown senders, and multi-participant group chats remain separate.
