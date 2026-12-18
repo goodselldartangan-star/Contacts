@@ -364,3 +364,8 @@ These entries were transcribed from the corresponding ZIP text sources and prese
 - `Randy/Randy_SMS/messages.md` — original `Randy.txt`; source display name preserved.
 
 A live tree recheck after this batch shows 289 files under `Conversations/`. The raw filename classification currently includes 122 SMS paths and 164 Instagram paths, plus three non-platform review/status files. These are structural counts only and do not establish source completeness or transcript verification.
+
+
+## Incremental SMS import — Jeremy Pooler (2026-12-18)
+
+Added `Conversations/Jeremy Pooler/Jeremy Pooler_SMS/messages.md` from the original `Jeremy Pooler.txt` export. The source display name and self-identification in the opening message support the folder assignment. Timestamped messages and visible photo placeholders were retained. The transcript has not yet been compared line-by-line against the archive entry; treat it as imported, not verified. No other source was merged into this file.
