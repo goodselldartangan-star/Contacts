@@ -1,7 +1,4 @@
-# Parker Mentor
-
-Source: SMS export `Parker Mentor.txt`
-Source identifier: `Parker Mentor_SMS`
+Conversation with Parker Mentor
 
 [May 28, 2026, 8:37 AM] Me: Hey parker. Me and Anna were messing with our Ditto and I think we did something so it didn't go through.
 
@@ -25,7 +22,7 @@ Would you know how we could  reach out to them?
 [Oct 17, 2026, 5:52 PM] Parker Mentor: Hey you’re still welcome to come
 [Oct 17, 2026, 5:52 PM] Parker Mentor: If you aren’t already coming
 [Oct 17, 2026, 6:18 PM] Me: I just pulled up.
-[Oct 17, 2026, 6:18 PM] Parker Mentor:  ​👍​ to “ I just pulled up. ” 
+[Oct 17, 2026, 6:18 PM] Parker Mentor: ​👍​ to “​I just pulled up.​”
 [Oct 17, 2026, 6:19 PM] Parker Mentor: Sounds good brother
 [Oct 17, 2026, 6:19 PM] Parker Mentor: Let me know when you’re at the door and I’ll let you in quietly
 [Oct 17, 2026, 6:19 PM] Parker Mentor: Anna has a seat for you
