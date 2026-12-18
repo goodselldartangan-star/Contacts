@@ -246,3 +246,28 @@ A fresh live-tree count after these changes:
 - 213 total files under `Conversations/`, including the two documentation files and the Emily neutral update record.
 
 Remaining from the full archive: **88 Instagram originals and 109 SMS originals**. The five named-contact moves do not change original source counts. The next batches must continue using the exact archive filenames and verify each transcript before marking it imported.
+
+
+## Incremental SMS import batch (2026-12-17)
+
+Additional original SMS source transcripts were committed directly into their person/source folders in small sections. Newly imported source records:
+
+- `Parker Mentor/SMS_Parker Mentor.txt.md`
+- `Jazmine/SMS_Jazmine.txt.md`
+- `Brandon/SMS_15416684276.txt.md` (sender explicitly identifies himself as Brandon)
+- `Keegan/SMS_14353618381.txt.md` (sender explicitly identifies himself as Keegan)
+- `Kristina/SMS_14354172129.txt.md` (sender explicitly identifies herself as Kristina)
+- `Ian Viveros/SMS_Ian Viveros.txt.md`
+- `Andy Rogers/SMS_Andy Rogers.txt.md`
+- `Stephanie Haacke/SMS_Mama 🐻 Stephanie Haacke.md` already exists as the canonical transcript; the duplicate attempt was removed.
+- `Hanna and Sara (shared number)/SMS_14065949498.txt.md` (kept together because both explicitly used the same phone)
+- `Sara (unconfirmed)/SMS_14062834525.txt.md` (first name only; not merged with Sara Roos)
+- `Morgan/SMS_18016005566.txt.md` (sender self-identifies as Morgan)
+- `Abbi/SMS_14359993145.txt.md` (sender self-identifies as Abbi)
+- `Unidentified/SMS_14063105266.md` (one-word “Hi”; identity unknown)
+
+Existing canonical files were retained when the same SMS source already existed. Duplicate attempts for Joy Smith, Karissa, Quentin Lowe, Paul Saunders, Reagan King, Kyle, Mike Boss, Mamma, Baby Cakes, and Stephanie Haacke were removed rather than keeping two versions of the same export. The duplicate Ian Viveros create attempt failed because its canonical file already existed; no overwrite was made.
+
+A fresh repository tree audit now shows **226 total files under Conversations/**: **159 Instagram-prefixed** and **64 SMS-prefixed**. These include the five supplemental continuation files and the Ella Instagram continuation. Counting original exports only, this corresponds to **158 Instagram transcripts and 61 SMS transcripts**. Against the archive totals (246 Instagram, 158 SMS), the outstanding import is therefore **88 Instagram and 97 SMS source transcripts**. This count is based on filename classification and still needs content-level reconciliation against every ZIP entry.
+
+The original Tiffany SMS transcript already contains its user-provided continuation appended at the end. Kaylee and Sarah continuation records are in their folders, but their original SMS exports are not yet present in the live tree. Emily's original SMS export and identity/platform provenance remain unresolved; `Emily-1.txt` remains separate under Unidentified.
