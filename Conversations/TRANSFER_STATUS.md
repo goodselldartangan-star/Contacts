@@ -146,3 +146,19 @@ Dart identified three structural defects that must be corrected before calling t
 A direct tree audit confirmed the five update records are currently stored as `Instagram_manual_updates.md` (Tiffany, Kaylee, Sarah, Emily, Ella). This is not an acceptable final structure. The current import is also incomplete: the relevant generated source package contains original SMS exports for Tiffany, Kaylee, and Sarah and Instagram exports for Ella Brown and Emily, but those source files are not all present alongside the updates in the live tree. Do not claim the updates have been correctly merged until the original matching source files have been imported and the appended continuations verified.
 
 The next reconciliation must therefore use the original ZIPs/package as source of truth, pair source files by stable account ID or exact SMS export filename, consolidate cross-platform records into the person's folder when identity is supported, and move unresolved records to `Unidentified/`. Do not use display-name-only matching for ambiguous records or merge distinct group chats.
+
+
+## Source-preserving reorganization package — generated 2026-12-17
+
+A deterministic package was regenerated from the original two ZIP exports. It contains 246/246 Instagram message HTML transcripts and 158/158 SMS text transcripts (404 total), with the original ZIP contents copied intact under `_Original_Exports/` to preserve media and other source assets.
+
+The five supplied continuations were appended to existing person/source transcripts rather than placed in separate manual-update files:
+- Tiffany → `Tiffany/SMS_Tiffany.txt.md`
+- Kaylee → `Kaylee/SMS_Kaylee.txt.md`
+- Sarah → `Sarah/SMS_Sarah.txt.md`
+- Emily → `Emily/SMS_Emily.txt.md` (Emily's Instagram account is consolidated into the same person folder; the supplemental update's platform is not asserted)
+- Ella Brown → `Ella Brown/Instagram_ellabrown_982698032464250.md`
+
+The package preserves source identifiers, source filenames, message ordering and timestamps, and marks unextractable Instagram blocks instead of silently omitting them. Group threads and ambiguous phone-only contacts remain separate.
+
+**Important:** the generated file `Conversations_final_source_preserving.zip` is not committed to this repository. This environment cannot transfer the local ZIP contents into GitHub in bulk, and I have not replaced the live repository files. The package's README documents the remaining validation boundary: deterministic reconversion from the supplied ZIPs is complete, but existing GitHub transcripts have not yet been byte-for-byte reconciled against the new generated versions. Do not treat the live repository as complete until the package is imported and compared.
