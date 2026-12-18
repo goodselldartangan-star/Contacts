@@ -162,3 +162,22 @@ The five supplied continuations were appended to existing person/source transcri
 The package preserves source identifiers, source filenames, message ordering and timestamps, and marks unextractable Instagram blocks instead of silently omitting them. Group threads and ambiguous phone-only contacts remain separate.
 
 **Important:** the generated file `Conversations_final_source_preserving.zip` is not committed to this repository. This environment cannot transfer the local ZIP contents into GitHub in bulk, and I have not replaced the live repository files. The package's README documents the remaining validation boundary: deterministic reconversion from the supplied ZIPs is complete, but existing GitHub transcripts have not yet been byte-for-byte reconciled against the new generated versions. Do not treat the live repository as complete until the package is imported and compared.
+
+
+
+## Reorganization package validation — 2026-12-17 22:51 MT
+
+A fresh package was generated from the two original ZIPs and independently validated:
+
+- 246 Instagram sources and 158 SMS sources (404 total) are present in the package.
+- Every one of the 404 manifest source SHA-256 values was checked against the exact original archive entry; **0 source-hash mismatches**.
+- ZIP integrity test passed; all 404 manifest paths resolve to included transcript files.
+- All 246 Instagram transcript filenames start with `Instagram_`; all 158 SMS transcript filenames start with `SMS_`.
+- The five supplied continuations are appended inside the relevant existing source transcripts: Tiffany/SMS, Kaylee/SMS, Sarah/SMS, Emily/SMS, Ella Brown/Instagram. Each continuation is clearly separated and has no invented timestamp. Emily's supplemental platform is explicitly not asserted.
+- Instagram HTML blocks: 52,487 represented; 1,483 with no extractable text are marked for review; 1,590 blocks include link/image/attachment references.
+
+The package is available in the ChatGPT conversation as `Conversations_reorganized_final.zip`. It contains transcript references to Instagram attachment assets, not the binary media files themselves. The two original ZIPs remain the authoritative source for those binaries.
+
+**Live GitHub state remains unmodified by this package build.** A fresh tree audit found 213 files under `Conversations/` (163 Instagram-labelled, 48 SMS-labelled, and 5 manual-update files). The bulk package cannot be transferred into GitHub through the currently available GitHub connector operations in this session, and direct git network access is unavailable. Therefore the five old manual-update files and the old platform placement in the live tree are not yet corrected. The validated package is ready for import, but the GitHub repository itself is not yet complete.
+
+The earlier status text that said the package contained copied original ZIP contents under `_Original_Exports/` is incorrect for this build; no binary assets are embedded in this package. Original archive paths and link references are retained instead.
