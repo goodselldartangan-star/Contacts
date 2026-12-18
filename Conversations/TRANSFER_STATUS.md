@@ -338,3 +338,25 @@ Five additional original SMS exports are now committed:
 Each file includes the original export filename and the timestamped source transcript. Emily's SMS is now stored in the `Emily/` person folder; this does not resolve which Instagram account, if any, is the same person. The original messages are preserved as supplied, including repeated lines and source typos. One additional source, `Brent.txt`, was intentionally held back because it contains a residential address in a message and should not be published verbatim without a privacy-safe handling decision.
 
 Live tree check after these commits: **361 paths** under `Conversations/`, of which **70 paths` are named with the `SMS_` prefix. These are raw path counts, not verified archive coverage. The 158 SMS archive exports still require exact filename reconciliation and full content comparison.
+
+
+## Incremental source imports — 2026-12-18
+
+New SMS exports added from the supplied `message.zip` in this pass:
+
+- `Unidentified/+14064177415_SMS/messages.md` — original `+14064177415.txt`; shared number used by Sara and her mother Becky, so identity is not assigned to one person.
+- `Unidentified/+14353345219_SMS/messages.md` — original `+14353345219.txt`; BTECH institutional number with different staff senders.
+- `Alice/+14354067293_SMS/messages.md` — original `+14354067293.txt`; sender explicitly identifies herself as Alice.
+- `Unidentified/+14153607036_SMS/messages.md` — original `+14153607036.txt`; AJ from Career Karma, retained pending individual/service identity clarification.
+- `Unidentified/5206033252_SMS/messages.md` — original `5206033252.txt`; sender identity not explicit.
+- `Miguel/+15593675715_SMS/messages.md` — original `+15593675715.txt`; sender explicitly identifies himself as Miguel; retained as a separate number source from any other Miguel thread.
+- `Unidentified/+14352372286 and 2 others_SMS/messages.md` — original group export `+14352372286 and 2 others.txt`; group participant phone identifiers preserved.
+- `Jesus Boss Guy/Jesus Boss Guy_SMS/messages.md` — original `Jesus Boss Guy.txt`.
+- `Caleb Manager/Caleb Manager_SMS/messages.md` — original `Caleb Manager.txt`; kept distinct from other Caleb-labelled sources.
+- `Elena/Elena_SMS/messages.md` — original `Elena.txt`.
+- `Lexy/Lexy_SMS/messages.md` — original `Lexy.txt`; photo placeholders retained.
+- `Serena/Serena_SMS/messages.md` — original `Serena.txt`; photo placeholders retained.
+- `Luciana/Luciana_SMS/messages.md` — original `Luciana.txt`.
+- `Kate/Kate_SMS/messages.md` — original `Kate.txt`.
+
+These entries were transcribed from the corresponding ZIP text sources and preserve their message timestamps and visible attachment placeholders. They have not yet undergone a byte-for-byte or line-by-line automated comparison, so they should be considered imported but not fully verified. The source archives remain authoritative. No new identity merges were made beyond names explicitly stated by the sender.
