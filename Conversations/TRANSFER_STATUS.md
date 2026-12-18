@@ -9,7 +9,7 @@ The supplied source exports contain:
 - 158 SMS text exports.
 - 5 newer user-provided conversation updates: Tiffany, Kaylee, Sarah, Emily, and Ella.
 
-These are source counts, not counts of files currently in GitHub. The original ZIPs remain the authoritative source for exact message text, ordering, timestamps, and attachments.
+These are source counts, not counts of files currently in GitHub. The original ZIPs remain the authoritative source for exact message text, ordering, timestamps, and attachments. A structural scan of the Instagram HTML found 52,487 message blocks; 1,406 blocks have no extractable text, including 518 blocks containing attachment links/images and 888 blocks with empty structural content. These must not be silently dropped or converted into invented message text. Attachment references and the empty-block cases need source-aware handling during transcript validation.
 
 ## Current GitHub inventory
 
@@ -53,4 +53,4 @@ Do not add a nested platform or account folder. Preserve each source independent
 
 ## Current work status
 
-The folder/source-file layout is substantially established for the files already in GitHub, but the source transfer and full transcript audit are incomplete. The exact remaining counts above are derived from the archive totals minus the current repository inventory; individual missing source IDs still need a full path-by-path reconciliation.
+The folder/source-file layout is substantially established for the files already in GitHub, but the source transfer and full transcript audit are incomplete. The exact remaining counts above are derived from the archive totals minus the current repository inventory; individual missing source IDs still need a full path-by-path reconciliation. The Instagram no-text-block audit is a separate quality-control finding and does not imply that those blocks were omitted from, or preserved in, any particular existing transcript.
