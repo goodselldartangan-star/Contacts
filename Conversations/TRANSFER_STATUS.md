@@ -54,3 +54,24 @@ Do not add a nested platform or account folder. Preserve each source independent
 ## Current work status
 
 The folder/source-file layout is substantially established for the files already in GitHub, but the source transfer and full transcript audit are incomplete. The exact remaining counts above are derived from the archive totals minus the current repository inventory; individual missing source IDs still need a full path-by-path reconciliation. The Instagram no-text-block audit is a separate quality-control finding and does not imply that those blocks were omitted from, or preserved in, any particular existing transcript.
+
+## Additional source-level audit (2026-12-17)
+
+The supplied SMS ZIP was re-opened and parsed independently:
+- 158 original SMS text exports.
+- 41,179 timestamped message records matched the export's line format.
+- This is a parsed-record count; nonstandard lines and attachment placeholders remain part of the raw source and should be preserved verbatim.
+- Repeated export display names are not safe merge keys. In particular, the same conversation display name may occur in more than one file, and group chats list several participants.
+
+The Instagram export was independently reopened:
+- 246 message HTML files: 206 inbox and 40 message-request conversations.
+- 52,487 HTML message blocks.
+- 1,406 blocks have no extractable text; 518 of these contain attachment links or image elements, and 888 have empty structural containers. Preserve the original attachment assets and block ordering when rebuilding transcripts.
+
+### Important source handling corrections
+
+- The SMS archive's original filenames are stable source identifiers when no number is present. Do not replace them with invented phone numbers.
+- Keep group conversations separate from one-to-one conversations, even when they share a participant.
+- Duplicate source display names must remain separate files with distinct suffixes derived from the original export filename (for example `SMS_Tyler.txt.md` and `SMS_Tyler-1.txt.md`).
+- The current repository inventory does not establish that the 88 missing Instagram and 150 missing SMS sources have been imported. The transcript transfer remains incomplete.
+- The existing transcript bodies have not yet been exhaustively compared against their exact source entries. Do not mark them verified until a content-level comparison is complete.
