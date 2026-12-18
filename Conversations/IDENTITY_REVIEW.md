@@ -164,3 +164,10 @@ No additional cross-person identity merges were made solely from similar names.
 - Compare each transcript against its exact ZIP entry, including timestamps, original order, message blocks, attachment placeholders, and media references.
 - Review source files currently in named folders where the original account/number-to-person link is not yet supported.
 - Do not mark the project complete based on file counts alone.
+
+
+## Group conversation placement correction — 2026-12-18
+
+A follow-up review identified group chats stored under participant-list or group-title folders. These are not individual people, so they were moved into the shared `Conversations/Group Conversations/` folder. This includes five Instagram group threads and eight SMS group threads. Their original account/source identifiers and transcript contents were preserved. Individual contact folders remain separate; no group thread was split into individual conversations.
+
+The latest recursive tree audit now reports 281 total files under Conversations/: 279 source/update records plus the two documentation files. The 279 records include 160 Instagram-labelled files, 118 SMS-labelled files, and one platform-neutral Emily update. There are 157 non-group folders (including Unidentified) and 13 files in Group Conversations/. There are still no nested folders below person/group folders, no legacy platform prefixes, no malformed .txt_SMS.md names, and no duplicate Instagram account IDs across the current source files. These remain structural counts, not proof that every original archive entry is present or verified.

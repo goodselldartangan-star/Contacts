@@ -396,3 +396,10 @@ Remaining required work:
 3. Compare every source file with the exact archive entry and correct any missing, reordered, or altered content.
 4. Preserve media and empty/non-text message blocks; do not silently drop attachment-only messages.
 5. Keep unresolved identities and group conversations separate until evidence supports a match.
+
+
+## Group conversation placement correction — 2026-12-18
+
+A follow-up review identified group chats stored under participant-list or group-title folders. These are not individual people, so they were moved into the shared `Conversations/Group Conversations/` folder. This includes five Instagram group threads and eight SMS group threads. Their original account/source identifiers and transcript contents were preserved. Individual contact folders remain separate; no group thread was split into individual conversations.
+
+The latest recursive tree audit now reports 281 total files under Conversations/: 279 source/update records plus the two documentation files. The 279 records include 160 Instagram-labelled files, 118 SMS-labelled files, and one platform-neutral Emily update. There are 157 non-group folders (including Unidentified) and 13 files in Group Conversations/. There are still no nested folders below person/group folders, no legacy platform prefixes, no malformed .txt_SMS.md names, and no duplicate Instagram account IDs across the current source files. These remain structural counts, not proof that every original archive entry is present or verified.
