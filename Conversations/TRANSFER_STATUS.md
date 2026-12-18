@@ -133,3 +133,16 @@ The full-archive no-text and attachment counts above supersede earlier rough cou
 3. Verify attachment references against the original Instagram export and preserve original assets or archive references.
 4. Complete identity matching while leaving ambiguous accounts and group threads separate.
 5. Validate the five user-provided manual updates remain separate supplemental records.
+
+
+## User review corrections (2026-12-17)
+
+Dart identified three structural defects that must be corrected before calling the archive complete:
+
+1. A named person's folder must contain every source that can be confidently matched to that person, not only the platform that happened to be imported first. A real name supported by the source history should be the folder name; preserve each Instagram account ID, SMS export filename/phone number, and group-thread identity as separate files within that same folder. Do not leave a person's SMS source under `Unidentified/` when a supported match exists.
+2. The five user-provided message updates must extend the matching person's existing conversation record rather than remain as standalone `Instagram_manual_updates.md` files. Their current filenames incorrectly label all five as Instagram even though several are SMS continuations or their precise platform provenance is not explicit. Preserve the update wording and mark its provenance and unknown date; do not assign a platform unless the source is established. Append as a clearly separated continuation to the correct source file only after matching the source, and never rewrite the historical export messages.
+3. Audit every file's platform label against its actual source. The file extension `.md` is only the Markdown storage format; the leading source label (for example `Instagram_` or `SMS_`) must reflect the original platform/export, not the destination folder or a guess. Correct mislabeled files and preserve original export filenames in headers.
+
+A direct tree audit confirmed the five update records are currently stored as `Instagram_manual_updates.md` (Tiffany, Kaylee, Sarah, Emily, Ella). This is not an acceptable final structure. The current import is also incomplete: the relevant generated source package contains original SMS exports for Tiffany, Kaylee, and Sarah and Instagram exports for Ella Brown and Emily, but those source files are not all present alongside the updates in the live tree. Do not claim the updates have been correctly merged until the original matching source files have been imported and the appended continuations verified.
+
+The next reconciliation must therefore use the original ZIPs/package as source of truth, pair source files by stable account ID or exact SMS export filename, consolidate cross-platform records into the person's folder when identity is supported, and move unresolved records to `Unidentified/`. Do not use display-name-only matching for ambiguous records or merge distinct group chats.
