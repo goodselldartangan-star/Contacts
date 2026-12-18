@@ -49,3 +49,15 @@ Conversations/
 ```
 
 For SMS exports where no phone number is supplied, use a stable identifier based on the original export filename and preserve that original filename in the transcript header. Never infer a phone number.
+
+## Follow-up source comparison (2026-12-17)
+
+The original exports were re-opened and message content was checked against the manual-update context.
+
+- **Ella Brown:** The Instagram export account `ellabrown_982698032464250` contains the Oct 28–30, 2025 exchange about Dart reaching out after remembering Bear Lake and Ella saying she and her brother bought a house in Saratoga. This is a strong direct match to the newer Ella message asking about Saratoga and recalling Bear Lake. Keep it under `Ella Brown/`.
+- **Sarah:** The Instagram export account `sarah_1524184328983065` is displayed as Sarah and contains the earlier 2024 discussion of the soap shop. The SMS `Sarah.txt` explicitly begins “Sarah from Instagram” on Feb 13, 2026. These facts establish a cross-platform relationship, but the SMS export does not identify the exact Instagram account. The account match is plausible but not fully proven from the archive alone; keep the candidate noted, do not merge automatically.
+- **Emily:** The Instagram export has an account displayed as “Emily 🥑” with source ID `emily_1023930949008408`. The supplied SMS `Emily.txt` explicitly identifies its sender as Sara's sister Emily and discusses photography. The newer manual Instagram update mentions Matt, Easter, and a soap-shop visit, but the exported Instagram account's available history does not yet independently establish that it is the same Emily. Do not assume the handle `@emilymr0se` from the manual note is the export's account ID. Keep the account candidate pending corroboration.
+- **Tiffany and Kaylee:** The SMS exports `Tiffany.txt` and `Kaylee.txt` exist and should be preserved as independent SMS sources. Their newer user-provided messages appear to continue existing relationships, but no exact Instagram account identifier has been established from the supplied evidence. Do not create or assign guessed Instagram accounts.
+- **Sarah, Tiffany, Kaylee, and Emily:** The manual updates should remain distinct supplemental sources from the original SMS exports. The raw SMS exports are not replacements for the newer message updates.
+
+These comparisons are source-derived clues, not a complete identity reconciliation. The 246 Instagram conversations and 158 SMS exports still need per-source transcript import and validation.
