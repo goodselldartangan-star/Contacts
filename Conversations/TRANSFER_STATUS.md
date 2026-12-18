@@ -271,3 +271,15 @@ Existing canonical files were retained when the same SMS source already existed.
 A fresh repository tree audit now shows **226 total files under Conversations/**: **159 Instagram-prefixed** and **64 SMS-prefixed**. These include the five supplemental continuation files and the Ella Instagram continuation. Counting original exports only, this corresponds to **158 Instagram transcripts and 61 SMS transcripts**. Against the archive totals (246 Instagram, 158 SMS), the outstanding import is therefore **88 Instagram and 97 SMS source transcripts**. This count is based on filename classification and still needs content-level reconciliation against every ZIP entry.
 
 The original Tiffany SMS transcript already contains its user-provided continuation appended at the end. Kaylee and Sarah continuation records are in their folders, but their original SMS exports are not yet present in the live tree. Emily's original SMS export and identity/platform provenance remain unresolved; `Emily-1.txt` remains separate under Unidentified.
+
+
+## Additional incremental SMS import batch
+
+Further original SMS exports have been added:
+
+- `Caleb (unverified)/SMS_Caleb.txt.md` — first name only; explicitly marked unverified.
+- `Adam (display label 3.0)/SMS_Adam 3. 0.txt.md` — preserves original display label; no full name inferred.
+- `Tyler/SMS_Tyler-1.txt.md` — original export suffix retained.
+- `Momma Lisa/SMS_Momma Lisa.txt.md`.
+
+After these additions and duplicate cleanup, the latest tree audit reports **228 files** under `Conversations/`: 159 Instagram-prefixed and 66 SMS-prefixed. This includes one Ella Instagram continuation and three SMS continuation files. The original-source counts are therefore **158 Instagram and 63 SMS**, leaving **88 Instagram and 95 SMS** of the archive totals still to reconcile/import. These are tree-based counts; full content-level comparison remains outstanding.
