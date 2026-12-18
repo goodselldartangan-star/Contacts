@@ -2,35 +2,50 @@
 
 Updated: 2026-12-17
 
-## Confirmed by Dart
+## Confirmed identity decisions
 
-- Duplicate Instagram display-name pairs refer to the same person. Keep each Instagram account as its own source folder under the shared person folder; do not combine account transcripts.
+- Emily is Instagram account @emilymr0se. The export display name is “Emily 🥑”; place that source under the person folder `Emily/` and preserve its account ID in the filename.
+- Dart confirmed the following duplicate Instagram display-name accounts refer to the same person. Keep each account as a separate source file directly inside that person's folder:
   - Heather Olsen: `heatherolsen_1254615781666559` and `921603735907797`.
   - Matt Smith: `mattsmith_479457423452050` and `mattsmith_922790991625095`.
   - Trysta Lebow: `trystalebow_136228551710604` and `905766387491532`.
-  - The two “FOLLOWERS & LIKES FOR FREE” display-name accounts are also the same sender identity per user's blanket confirmation, but retain them as separate source records and flag as likely spam.
-- All duplicate SMS exports with the same base contact/group filename are the same contact/group. Keep every original export as a separate source folder under that shared contact/group. Repeated base names in the supplied SMS ZIP: Emily (2 files); My Romance Frenemy ❤️ and 2 others (4); Mom and 1 other (3); Lena and 1 other (2); My Romance Frenemy ❤️ and 1 other (3); Tyler (2); Grace and 1 other (2); Matt (2); +18339913448 (2); ʼUNKNOWN_SENDER!ʼ and 1 other (2); Makayla (2). Group names with different participant counts (e.g. “and 1 other” vs “and 2 others”) remain distinct groups.
-- Emily is Instagram account @emilymr0se. The export's visible display name is “Emily 🥑”; map that account to the person folder Emily. The archive path ID is `emily_1023930949008408`; preserve that export ID as source metadata.
+  - The two “FOLLOWERS & LIKES FOR FREE” display-name accounts were also confirmed as the same sender identity; retain separate source files and flag likely spam.
+- Dart confirmed that duplicate SMS exports with the same base contact/group filename represent the same contact/group. Keep every original export as a separate source file. Repeated base names in the supplied SMS ZIP include Emily (2), My Romance Frenemy ❤️ and 2 others (4), Mom and 1 other (3), Lena and 1 other (2), My Romance Frenemy ❤️ and 1 other (3), Tyler (2), Grace and 1 other (2), Matt (2), +18339913448 (2), ʼUNKNOWN_SENDER!ʼ and 1 other (2), and Makayla (2). Distinct group participant lists remain distinct sources.
+- Tiffany, Kaylee, Emily, Ella, and Sarah have newer user-provided message updates. Keep each update in its own clearly named supplemental source file directly inside the appropriate person folder; do not merge it into an export transcript or overwrite original messages.
 
-## Message-context matches
+## Cross-source matches
 
-- Tiffany manual update -> SMS contact Tiffany. The SMS export contains the earlier conversation and a Dec 13, 2026 catch-up invitation; the supplied update continues the same post-holiday catch-up thread. High confidence.
-- Kaylee manual update -> SMS contact Kaylee. The SMS export mentions the same Thermo workplace, forklift/scissor-lift certifications, day shift, 10-hour shifts, weekends with family, and the pediatric-nursing/school discussion. High confidence.
-- Emily manual update -> SMS contact Emily and person Emily / @emilymr0se. The SMS export contains the same e-commerce business, Matt, Easter visit, soap-shop outing, and Dec 14, 2026 messages. High confidence.
-- Ella manual update -> Instagram account Ella Brown (`ellabrown_982698032464250`). The Instagram thread explicitly discusses Saratoga Springs, moving there with her brother, and Bear Lake nostalgia. High confidence.
-- Sarah manual update -> SMS contact Sarah. Dart confirmed the new messages are newer messages missing from the SMS export and are the same person. Keep the original SMS export and the newer update as separate source files under `Conversations/Sarah/`. The SMS Sarah says she is “Sarah from Instagram” on Feb 13, 2026. The SMS conversation discusses therapy, relationships, hobbies, coloring, Legos, and a possible hike; the newer update continues the hug/hiking discussion. This establishes the update-to-SMS identity match. The exact Instagram account is not conclusively identified yet: the export has two Sarah accounts (`sarah_1524184328983065` and `sarahgallup_1489478239120341`), and the SMS conversation's Feb 2026 topics appear closer to Sarah Gallup, but do not merge the Instagram account until corroborated.
+- Tiffany update -> SMS Tiffany: high confidence based on the continued catch-up thread and matching context.
+- Kaylee update -> SMS Kaylee: high confidence based on matching workplace, certifications, schedule, family, and school discussion.
+- Emily update -> SMS Emily and person Emily / @emilymr0se: high confidence based on matching business, people, visits, and dated messages.
+- Ella update -> Instagram account Ella Brown (`ellabrown_982698032464250`): high confidence based on matching Saratoga Springs, her brother, and Bear Lake discussion.
+- Sarah update -> SMS Sarah: Dart explicitly confirmed this match. Keep the SMS export and newer update as separate files in `Sarah/`. The SMS conversation identifies Sarah as “Sarah from Instagram” on Feb 13, 2026. The exact Instagram account remains unresolved: candidate accounts include `sarah_1524184328983065` and `sarahgallup_1489478239120341`. Do not assign either account to this person without stronger corroboration.
 
-## Instagram User accounts
+## Instagram “Instagram User” accounts
 
-All accounts exported with the display name “Instagram User” are intentionally kept together in a separate comparison area, with each account ID retained as a distinct source. Do not merge them into named people until individually identified.
+The original Instagram export contains 65 conversations displayed as “Instagram User”. Keep every account ID as a separate file in an `Unidentified/` or dedicated comparison area until individually identified. Do not merge them into named people based on generic display names. The earlier repository notes said 28 had been transferred; that historical count has not been re-audited against the current archive path-by-path.
 
-- Original export contains 65 such accounts.
-- 28 had already been transferred to GitHub and were moved under `Conversations/Instagram User/For later comparison/`.
-- The remaining 37 still need to be transferred from the original Instagram export.
+## Unresolved identity policy
 
-## Important handling rules
+- A matching display name alone is not sufficient evidence to merge two sources.
+- Preserve source account IDs, phone numbers, and original SMS export filenames.
+- Keep group conversations separate from individual conversations.
+- Use message content and timestamps as corroboration, not as permission to guess.
+- Leave ambiguous records in `Unidentified/` and collect the unresolved candidates for Dart to review in a batch.
 
-- Same display name does not automatically mean same individual unless Dart confirmed that duplicate display-name group.
-- Preserve each account ID / phone number / original export filename as a distinct source folder.
-- Never merge transcripts across sources. A person folder may contain multiple platform/account folders.
-- Use message content and timestamps as evidence, but leave ambiguous matches unresolved.
+## Required file layout
+
+Each person's folder contains the platform/source files directly, with no nested platform or account folders:
+
+```
+Conversations/
+  Person Name/
+    Instagram_<account_id>.md
+    SMS_<phone_or_source_identifier>.md
+    Instagram_manual_updates.md
+  Unidentified/
+    Instagram_<account_id>.md
+    SMS_<phone_or_source_identifier>.md
+```
+
+For SMS exports where no phone number is supplied, use a stable identifier based on the original export filename and preserve that original filename in the transcript header. Never infer a phone number.
