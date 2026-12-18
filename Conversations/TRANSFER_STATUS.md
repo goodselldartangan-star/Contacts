@@ -110,3 +110,26 @@ The 246 Instagram HTML conversations comprise both inbox and message-request sou
 ### Completion criteria
 
 The archive is complete only when all 246 Instagram sources and all 158 SMS exports have a source-preserving transcript, every existing transcript has been compared against the original, media references are retained, and uncertain identity assignments are listed separately for Dart's review.
+
+## Full-source conversion package generated
+
+A separate source-preserving import package was generated from both supplied ZIP archives:
+
+- 246 Instagram conversations converted to Markdown, retaining sender order, source timestamps, account/source identifiers, and original archive-relative paths.
+- 158 SMS exports converted to Markdown, retaining original export filenames and raw SMS text bodies.
+- 52,487 Instagram message blocks represented.
+- 1,483 blocks had no extractable text and are explicitly represented with a review placeholder.
+- 1,590 blocks contain attachment/link/image elements; references are retained in the Markdown.
+- 41,179 SMS lines matched the timestamped-message pattern; all other raw lines are retained too.
+
+The package is attached to the ChatGPT conversation as `Conversations_full_source_import.zip`. It is **not yet committed to this GitHub repository**. It keeps Instagram and SMS in separate source roots and does not automatically merge identities. The live repository currently contains 158 Instagram source files and 48 SMS source files, so the generated package must be reconciled against those files before import.
+
+The full-archive no-text and attachment counts above supersede earlier rough counts. The categories overlap and are not mutually exclusive.
+
+### Remaining work
+
+1. Reconcile the 404 generated source transcripts against the 206 existing repository source files by stable account ID and original SMS filename.
+2. Import only missing sources; compare existing files with the generated source versions before replacing anything.
+3. Verify attachment references against the original Instagram export and preserve original assets or archive references.
+4. Complete identity matching while leaving ambiguous accounts and group threads separate.
+5. Validate the five user-provided manual updates remain separate supplemental records.
