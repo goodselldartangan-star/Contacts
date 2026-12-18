@@ -11,7 +11,7 @@ Updated: 2026-12-17
   - Trysta Lebow: `trystalebow_136228551710604` and `905766387491532`.
   - The two “FOLLOWERS & LIKES FOR FREE” display-name accounts were also confirmed as the same sender identity; retain separate source files and flag likely spam.
 - Dart confirmed that duplicate SMS exports with the same base contact/group filename represent the same contact/group. Keep every original export as a separate source file. Repeated base names in the supplied SMS ZIP include Emily (2), My Romance Frenemy ❤️ and 2 others (4), Mom and 1 other (3), Lena and 1 other (2), My Romance Frenemy ❤️ and 1 other (3), Tyler (2), Grace and 1 other (2), Matt (2), +18339913448 (2), ʼUNKNOWN_SENDER!ʼ and 1 other (2), and Makayla (2). Distinct group participant lists remain distinct sources.
-- Tiffany, Kaylee, Emily, Ella, and Sarah have newer user-provided message updates. Keep each update in its own clearly named supplemental source file directly inside the appropriate person folder; do not merge it into an export transcript or overwrite original messages.
+- Tiffany, Kaylee, Emily, Ella, and Sarah have newer user-provided message updates. Keep each update in its own clearly named supplemental source file directly inside the appropriate person folder; do not merge it into an export transcript or overwrite original messages. The continuation filename must not falsely label the update as Instagram when its platform is SMS or not established.
 
 ## Cross-source matches
 
@@ -61,3 +61,18 @@ The original exports were re-opened and message content was checked against the 
 - **Sarah, Tiffany, Kaylee, and Emily:** The manual updates should remain distinct supplemental sources from the original SMS exports. The raw SMS exports are not replacements for the newer message updates.
 
 These comparisons are source-derived clues, not a complete identity reconciliation. The 246 Instagram conversations and 158 SMS exports still need per-source transcript import and validation.
+
+
+## Repository correction applied (2026-12-17)
+
+The five incorrectly named `Instagram_manual_updates.md` records were relocated using a single Git tree commit, preserving their exact blob contents and person-folder placement:
+
+- `Tiffany/SMS_Tiffany_user_provided_continuation.md` — SMS provenance supported by the identity review.
+- `Kaylee/SMS_Kaylee_user_provided_continuation.md` — SMS provenance supported by the identity review.
+- `Sarah/SMS_Sarah_user_provided_continuation.md` — SMS provenance supported by the identity review.
+- `Emily/UserProvided_Update_platform_unverified.md` — kept neutral because the update's originating platform is not established by the supplied update itself.
+- `Ella Brown/Instagram_ellabrown_982698032464250_user_provided_continuation.md` — Instagram identity match is strongly supported by the account ID and matching Saratoga/Bear Lake history.
+
+The user-provided continuation files remain separate from the original export transcripts, as specified above, but now live directly inside the matching person's folder and no longer falsely identify every update as Instagram. Original exports must remain immutable; append/merge should not be done unless the user explicitly changes that preservation rule.
+
+The repository tree currently still lacks the original `Tiffany.txt`, `Kaylee.txt`, `Sarah.txt`, and `Emily.txt` SMS export transcripts, despite those source exports being present in the supplied SMS ZIP. These must be imported under the respective person folders as `SMS_<original_export_filename>.md`. Do not confuse `Emily-1.txt` with `Emily.txt`; keep the former unidentified unless independent matching evidence is found.
