@@ -103,3 +103,64 @@ Still unresolved:
 - `Sara.txt` versus the phone-number SMS export whose first message identifies the sender as Sara: do not merge based on first name alone.
 - Generic SMS labels such as Jessica, Joy, Sam, Matt, Kyle, Tyler, and Maty remain distinct until source-history matching establishes the actual person.
 - Numeric-only senders, unknown senders, and multi-participant group chats remain separate.
+
+
+## Current structure correction — 2026-12-18 (supersedes older layout notes)
+
+The canonical layout is now one person folder with one Markdown file per distinct source directly inside it. There are no nested platform/account folders.
+
+```text
+Conversations/
+  Person Name/
+    +15551234567_SMS.md
+    accountname_123456789_Instagram.md
+    SMS_OriginalExportName.md
+  Unidentified/
+    +15551234567_SMS.md
+    accountname_123456789_Instagram.md
+```
+
+- SMS phone sources use the phone number as the stable identifier, with _SMS.md to identify the source.
+- Instagram sources preserve the username and numeric account ID, with _Instagram.md.
+- SMS exports without a known phone number use the original export name as the identifier; do not invent a number.
+- Multiple accounts or numbers belonging to the same person remain separate files in that person's folder.
+- Group chats remain separate sources. Do not split a group conversation into individual conversations.
+- Uncertain identities remain in Unidentified/ or in their existing explicitly unverified folder.
+
+### Structural audit results
+
+A recursive GitHub tree check after the correction found 281 total files under Conversations/, comprising:
+- 279 conversation/source records.
+- 160 Instagram-labelled files.
+- 118 SMS-labelled files.
+- 1 platform-neutral Emily user-provided update.
+- 2 documentation files (IDENTITY_REVIEW.md and TRANSFER_STATUS.md).
+- 162 person/source folders.
+- 0 nested files below the person-folder level.
+- 0 remaining legacy Instagram_... or SMS_... prefix filenames.
+- 0 remaining .txt_SMS.md filename suffixes.
+- 0 duplicate Instagram account IDs across person folders.
+
+These are structural filename counts, not verified archive-coverage counts. The archive inventory remains 246 Instagram conversations (inbox plus message requests) and 158 SMS text exports. Some current source-labelled files are user-provided continuations rather than complete original exports; the full archive-to-repository reconciliation and transcript comparison remain incomplete.
+
+### Duplicate account folders consolidated
+
+The following same-account-ID duplicates were consolidated into one person folder, retaining differing prior transcript renderings inside the canonical account file for audit: Lena/LenaWinn; Riya Singh/Riya singh; Ana Wright/ana wright; Ashlyn Richardss/ashlyn._.richardss; Abby/a•bb•y display-name folders; Keshi Mateu/keshi mateu😍❤️; Sadie/sadie 🦢; Anika/✨𝒶𝓃𝒾𝓀𝒶✨; Samm/𝖘𝖆𝖒𝖒🦷; and Muhammad Yusufi/Unidentified.
+
+No additional cross-person identity merges were made solely from similar names.
+
+### Manual-update cleanup
+
+- Tiffany's supplied continuation remains appended to the original Tiffany SMS transcript; the duplicate unknown-account Instagram-labelled copy was removed.
+- Kaylee's supplied continuation remains in Kaylee/Kaylee_SMS.md; the duplicate unknown-account Instagram-labelled copy was removed. The original Kaylee.txt export is still not present in the canonical transcript.
+- Sarah's supplied continuation remains in Sarah/Sarah_SMS.md; the candidate Instagram-account-labelled copy was removed because the exact Instagram account is not proven. The original Sarah.txt export is still not present in the canonical transcript.
+- Emily's update remains in Emily/UserProvided_Update_platform_unverified.md; the duplicate unknown-account Instagram-labelled copy was removed.
+- Ella's supplied update remains associated with the Ella Brown account ID, but the full original Instagram export still needs to be restored/compared. The current file should not be treated as a complete source transcript.
+
+### Known remaining accuracy work
+
+- Reconcile all 246 Instagram archive entries and 158 SMS export filenames against the current files by exact source ID/path.
+- Import missing originals, including the known missing Kaylee and Sarah SMS exports and the original Ella Brown Instagram export.
+- Compare each transcript against its exact ZIP entry, including timestamps, original order, message blocks, attachment placeholders, and media references.
+- Review source files currently in named folders where the original account/number-to-person link is not yet supported.
+- Do not mark the project complete based on file counts alone.

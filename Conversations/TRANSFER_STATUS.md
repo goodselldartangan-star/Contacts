@@ -369,3 +369,30 @@ A live tree recheck after this batch shows 289 files under `Conversations/`. The
 ## Incremental SMS import — Jeremy Pooler (2026-12-18)
 
 Added `Conversations/Jeremy Pooler/Jeremy Pooler_SMS/messages.md` from the original `Jeremy Pooler.txt` export. The source display name and self-identification in the opening message support the folder assignment. Timestamped messages and visible photo placeholders were retained. The transcript has not yet been compared line-by-line against the archive entry; treat it as imported, not verified. No other source was merged into this file.
+
+
+## Current structural audit — 2026-12-18 (supersedes earlier tree counts)
+
+The live GitHub tree was reorganized to the user's current required structure: Conversations/Person Name/source-file.md. Each source file is directly inside its person's folder. No nested account/platform folders remain.
+
+Latest live tree inventory:
+- 281 total files under Conversations/.
+- 279 conversation/source records: 160 Instagram-labelled, 118 SMS-labelled, and 1 separate platform-neutral user-provided update.
+- 2 documentation files.
+- 162 person folders.
+- No nested source folders, no old Instagram_.../SMS_... prefixes, no .txt_SMS.md suffixes, and no duplicate Instagram account IDs across person folders.
+
+These counts do not prove that all original sources have been imported. The original archives contain 246 Instagram conversations (including message requests) and 158 SMS exports. Some currently named Instagram/SMS files are user-provided continuations rather than complete original export transcripts. The archive-to-repository source mapping and line-level transcript verification are still incomplete. The known original sources Kaylee.txt, Sarah.txt, and the Ella Brown Instagram export require restoration/comparison; do not count their continuation-only files as full original exports.
+
+Structural corrections applied:
+- Consolidated duplicate person folders for the same Instagram account IDs (Lena, Riya Singh, Ana Wright, Ashlyn Richardss, Abby, Keshi Mateu, Sadie, Anika, Samm, and Muhammad Yusufi).
+- Removed duplicate/misattributed manual-update copies for Tiffany, Kaylee, Sarah, and Emily while retaining their canonical continuation records.
+- Kept the exact Sarah Instagram account unresolved rather than assigning the user-provided continuation to a candidate account.
+- Renamed malformed SMS filenames ending in .txt_SMS.md to clean source filenames and consolidated Brandon's duplicate phone-number transcript into one +15416684276_SMS.md file, preserving the alternate rendering for audit.
+
+Remaining required work:
+1. Reconcile every one of the 246 Instagram and 158 SMS archive entries to a canonical file.
+2. Restore missing original exports and append confirmed user-provided continuations after the originals without invented timestamps.
+3. Compare every source file with the exact archive entry and correct any missing, reordered, or altered content.
+4. Preserve media and empty/non-text message blocks; do not silently drop attachment-only messages.
+5. Keep unresolved identities and group conversations separate until evidence supports a match.
