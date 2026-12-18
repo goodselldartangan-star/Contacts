@@ -360,3 +360,7 @@ New SMS exports added from the supplied `message.zip` in this pass:
 - `Kate/Kate_SMS/messages.md` — original `Kate.txt`.
 
 These entries were transcribed from the corresponding ZIP text sources and preserve their message timestamps and visible attachment placeholders. They have not yet undergone a byte-for-byte or line-by-line automated comparison, so they should be considered imported but not fully verified. The source archives remain authoritative. No new identity merges were made beyond names explicitly stated by the sender.
+
+- `Randy/Randy_SMS/messages.md` — original `Randy.txt`; source display name preserved.
+
+A live tree recheck after this batch shows 289 files under `Conversations/`. The raw filename classification currently includes 122 SMS paths and 164 Instagram paths, plus three non-platform review/status files. These are structural counts only and do not establish source completeness or transcript verification.
