@@ -11,7 +11,7 @@ Updated: 2026-12-17
   - Trysta Lebow: `trystalebow_136228551710604` and `905766387491532`.
   - The two “FOLLOWERS & LIKES FOR FREE” display-name accounts were also confirmed as the same sender identity; retain separate source files and flag likely spam.
 - Dart confirmed that duplicate SMS exports with the same base contact/group filename represent the same contact/group. Keep every original export as a separate source file. Repeated base names in the supplied SMS ZIP include Emily (2), My Romance Frenemy ❤️ and 2 others (4), Mom and 1 other (3), Lena and 1 other (2), My Romance Frenemy ❤️ and 1 other (3), Tyler (2), Grace and 1 other (2), Matt (2), +18339913448 (2), ʼUNKNOWN_SENDER!ʼ and 1 other (2), and Makayla (2). Distinct group participant lists remain distinct sources.
-- Tiffany, Kaylee, Emily, Ella, and Sarah have newer user-provided message updates. Keep each update in its own clearly named supplemental source file directly inside the appropriate person folder; do not merge it into an export transcript or overwrite original messages. The continuation filename must not falsely label the update as Instagram when its platform is SMS or not established.
+- Tiffany, Kaylee, Emily, Ella, and Sarah have newer user-provided message updates. Keep each update in the matching person's folder. When the originating platform/source is established, append the continuation to that person's existing transcript for that source, under a clearly marked supplemental-continuation heading, without altering historical messages. When platform provenance is not established (Emily), keep a neutral supplemental record in the same person folder until provenance can be confirmed. Never invent timestamps.
 
 ## Cross-source matches
 
@@ -42,7 +42,7 @@ Conversations/
   Person Name/
     Instagram_<account_id>.md
     SMS_<phone_or_source_identifier>.md
-    Instagram_manual_updates.md
+    UserProvided_Update_platform_unverified.md (only if source is unverified)
   Unidentified/
     Instagram_<account_id>.md
     SMS_<phone_or_source_identifier>.md
@@ -73,6 +73,18 @@ The five incorrectly named `Instagram_manual_updates.md` records were relocated 
 - `Emily/UserProvided_Update_platform_unverified.md` — kept neutral because the update's originating platform is not established by the supplied update itself.
 - `Ella Brown/Instagram_ellabrown_982698032464250_user_provided_continuation.md` — Instagram identity match is strongly supported by the account ID and matching Saratoga/Bear Lake history.
 
-The user-provided continuation files remain separate from the original export transcripts, as specified above, but now live directly inside the matching person's folder and no longer falsely identify every update as Instagram. Original exports must remain immutable; append/merge should not be done unless the user explicitly changes that preservation rule.
+The user-provided continuation files now live directly inside matching person folders. The user's latest instruction supersedes the older separate-file-only rule: append each continuation to its matching source transcript once the original source is present and confirmed, preserving the original transcript verbatim and placing the continuation after it with a clear provenance marker and no invented timestamp. Emily remains platform-neutral until verified.
 
 The repository tree currently still lacks the original `Tiffany.txt`, `Kaylee.txt`, `Sarah.txt`, and `Emily.txt` SMS export transcripts, despite those source exports being present in the supplied SMS ZIP. These must be imported under the respective person folders as `SMS_<original_export_filename>.md`. Do not confuse `Emily-1.txt` with `Emily.txt`; keep the former unidentified unless independent matching evidence is found.
+
+
+## Active completion checklist (supersedes older transfer notes)
+
+- [ ] Import the 88 missing Instagram source transcripts (246 archive sources minus 158 original Instagram transcripts currently present).
+- [ ] Import the 110 missing SMS exports (158 archive sources minus 48 original SMS transcripts currently present).
+- [ ] Place the original `Tiffany.txt`, `Kaylee.txt`, and `Sarah.txt` under their named folders as SMS transcripts; place `Emily.txt` under `Emily/` only after confirming the source identity; keep `Emily-1.txt` separate in `Unidentified/`.
+- [ ] Append Tiffany, Kaylee, and Sarah continuations to their matching SMS transcripts after import; resolve Emily's platform before appending; Ella's continuation belongs with the verified Ella Brown Instagram source.
+- [ ] Reconcile all 404 archive paths to repository paths by exact Instagram account ID or original SMS filename.
+- [ ] Compare every repository transcript with its original ZIP entry; preserve raw lines, timestamp order, attachment references, and all non-text blocks.
+- [ ] Audit every filename's platform prefix and every person's folder assignment; keep group chats and ambiguous identities separate.
+- [ ] Produce a final unresolved-identity list for user review and update transfer counts only after verification.
