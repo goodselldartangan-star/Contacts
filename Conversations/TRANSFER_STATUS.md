@@ -75,3 +75,7 @@ The Instagram export was independently reopened:
 - Duplicate source display names must remain separate files with distinct suffixes derived from the original export filename (for example `SMS_Tyler.txt.md` and `SMS_Tyler-1.txt.md`).
 - The current repository inventory does not establish that the 88 missing Instagram and 150 missing SMS sources have been imported. The transcript transfer remains incomplete.
 - The existing transcript bodies have not yet been exhaustively compared against their exact source entries. Do not mark them verified until a content-level comparison is complete.
+
+## Supplemental SMS batch imported
+
+A further 20 SMS source exports were added as separate files under `Conversations/Unidentified/`, retaining each original export filename in the Markdown header and preserving the original timestamped message lines. This batch deliberately leaves identity unresolved, including group conversations and phone-number-only sources. Duplicate export names retain distinct suffixes. These 20 files are a partial import only; the remaining SMS source exports still need to be transferred and checked, and these abbreviated small-file imports have not yet undergone a full byte-for-byte source comparison.
