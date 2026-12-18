@@ -9,7 +9,7 @@ Updated: 2026-12-17
   - Matt Smith: `mattsmith_479457423452050` and `mattsmith_922790991625095`.
   - Trysta Lebow: `trystalebow_136228551710604` and `905766387491532`.
   - The two “FOLLOWERS & LIKES FOR FREE” display-name accounts are also the same sender identity per user's blanket confirmation, but retain them as separate source records and flag as likely spam.
-- All duplicate SMS exports previously identified by the user are the same contact/group. Keep every original export as a separate source folder under that shared contact/group.
+- All duplicate SMS exports with the same base contact/group filename are the same contact/group. Keep every original export as a separate source folder under that shared contact/group. Repeated base names in the supplied SMS ZIP: Emily (2 files); My Romance Frenemy ❤️ and 2 others (4); Mom and 1 other (3); Lena and 1 other (2); My Romance Frenemy ❤️ and 1 other (3); Tyler (2); Grace and 1 other (2); Matt (2); +18339913448 (2); ʼUNKNOWN_SENDER!ʼ and 1 other (2); Makayla (2). Group names with different participant counts (e.g. “and 1 other” vs “and 2 others”) remain distinct groups.
 - Emily is Instagram account @emilymr0se. The export's visible display name is “Emily 🥑”; map that account to the person folder Emily. The archive path ID is `emily_1023930949008408`; preserve that export ID as source metadata.
 
 ## Message-context matches
@@ -18,7 +18,7 @@ Updated: 2026-12-17
 - Kaylee manual update -> SMS contact Kaylee. The SMS export mentions the same Thermo workplace, forklift/scissor-lift certifications, day shift, 10-hour shifts, weekends with family, and the pediatric-nursing/school discussion. High confidence.
 - Emily manual update -> SMS contact Emily and person Emily / @emilymr0se. The SMS export contains the same e-commerce business, Matt, Easter visit, soap-shop outing, and Dec 14, 2026 messages. High confidence.
 - Ella manual update -> Instagram account Ella Brown (`ellabrown_982698032464250`). The Instagram thread explicitly discusses Saratoga Springs, moving there with her brother, and Bear Lake nostalgia. High confidence.
-- Sarah manual update is not merged yet. The Instagram export has two distinct Sarah accounts: `sarah_1524184328983065` and `sarahgallup_1489478239120341`. Both have hiking/hug-related context, and the SMS contact Sarah explicitly says she is “Sarah from Instagram.” The available excerpts do not prove which Sarah matches the supplied update. Keep the update separate pending Dart's confirmation.
+- Sarah manual update is not merged yet. The Instagram export has two distinct Sarah accounts: `sarah_1524184328983065` and `sarahgallup_1489478239120341`. The manual update's hug + first-hike/someday thread looks more like the first Sarah account, which discusses hugs and going hiking together in Sep 2024; Sarah Gallup also discusses hugs and hiking, so this remains a likely rather than certain match. Separately, the SMS contact Sarah says she is “Sarah from Instagram” on Feb 13, 2026. The SMS thread's Feb 2026 therapy, partner, and hobby context aligns more closely with Sarah Gallup's Feb 2026 Instagram thread. Keep the SMS Sarah source and the manual Sarah update separate until Dart confirms whether these are the same or different Sarahs.
 
 ## Instagram User accounts
 
