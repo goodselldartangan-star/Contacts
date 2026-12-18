@@ -83,3 +83,30 @@ A further 40 SMS source exports were added as separate files under `Conversation
 Four supplemental SMS batches of 10 source files each were imported under `Unidentified/` (40 additional SMS sources imported across the four batches so far). These files preserve the source export filenames and timestamped message lines; identity assignments were intentionally withheld. The full 158-file SMS archive is still not completely transferred.
 
 A fourth small-source SMS batch was imported under `Unidentified/`. The imports were transcribed from the supplied ZIP text into Markdown; this is not a byte-for-byte verification process. A final audit must compare each imported Markdown body line-by-line with the ZIP source and correct any transcription differences, while retaining attachment placeholders and original export filenames.
+
+## Re-audit performed 2026-12-17 22:38 MT
+
+The repository tree was re-counted directly from GitHub after reopening both uploaded ZIPs in the active workspace.
+
+| Item | Source archive | Current repository |
+|---|---:|---:|
+| Instagram conversation HTML files | 246 | 158 source transcript files |
+| SMS text exports | 158 | 48 source transcript files |
+| User-provided supplemental updates | 5 | 5 manual-update files |
+
+**Remaining source imports by count:** 88 Instagram conversations and 110 SMS exports. The prior status statement that only 150 SMS exports remained was incorrect; the ZIP contains 158 exports, not 198. The prior statement that 88 Instagram and 150 SMS remained is therefore superseded by this direct re-audit.
+
+The 246 Instagram HTML conversations comprise both inbox and message-request sources. Do not silently exclude message requests. Every conversation path in the ZIP needs one corresponding source file or an explicitly documented exclusion with reason.
+
+### Validation status
+
+- Counts above are independently checked against the ZIP directory listings and the live GitHub tree.
+- This pass has **not** completed a content-level comparison of the 158 existing Instagram transcripts or 48 existing SMS transcripts against their original source files.
+- The 40 SMS files added in prior batches were created from manually transcribed excerpts rather than a programmatic full-file conversion; they are not considered verified.
+- Instagram attachment and empty-block findings remain: 518 blocks contain attachment links/images without extractable text, and 888 blocks have empty structural containers. Keep original media references and message ordering.
+- No identity should be inferred from a generic display name alone. Keep group threads separate and preserve account IDs/original SMS export filenames.
+- Manual updates are separate source records with unknown timestamps where none were supplied. Do not invent dates or merge them into archive transcripts.
+
+### Completion criteria
+
+The archive is complete only when all 246 Instagram sources and all 158 SMS exports have a source-preserving transcript, every existing transcript has been compared against the original, media references are retained, and uncertain identity assignments are listed separately for Dart's review.
