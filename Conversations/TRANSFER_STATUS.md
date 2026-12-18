@@ -309,3 +309,17 @@ A new recursive Git tree inspection confirms 65 paths currently named with the `
 The current named-folder continuations for Kaylee and Sarah are **not yet complete source transcripts**: their files currently contain the user-provided newer messages, while the original `Kaylee.txt` and `Sarah.txt` archive exports have not been merged into those files. The earlier note saying they had been consolidated into canonical files describes the intended structure, not completed source reconciliation. Tiffany's file contains the original `Tiffany.txt` export and her continuation. Emily's platform-neutral update remains separate because its source platform has not been established.
 
 No source-complete status is claimed. The next required action is to transfer the actual original archive contents, not merely add filename placeholders or update status notes. Every archive entry must be matched by its exact source filename/account ID and then content-checked.
+
+
+## Further source imports — 2026-12-17 23:25 MT
+
+New original SMS exports added from the supplied `message.zip` in this pass:
+
+- `Aiden/SMS_Aiden.txt.md` — original `Aiden.txt`, full export retained.
+- `Gavyn/SMS_Gavyn.txt.md` — original `Gavyn.txt`, full export retained.
+- `Kylea/SMS_Kylea.txt.md` — original `Kylea.txt`, full export retained.
+- `Emily/SMS_Emily.txt.md` — original `Emily.txt`, full export retained. Its own sender identity is preserved; no unverified Instagram account ID was assigned.
+
+These four transcripts preserve the original export wording, timestamps, repeated messages, and source filename headers. They are new imports, not source-completeness claims. The Kaylee and Sarah originals are still not merged with their user-provided continuations. The Brent export was not copied in this pass because its raw message text contains a personal residential address; publishing that message verbatim to the repository could expose sensitive personal information. It remains in the original uploaded archive.
+
+A fresh tree check after these commits reports 359 total paths under `Conversations/`, including 69 paths with the `SMS_` prefix. This remains a structural count only; it is not a validated archive coverage count.
