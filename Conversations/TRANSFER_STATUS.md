@@ -300,3 +300,12 @@ After these additions and duplicate cleanup, the latest tree audit reports **228
 3. Reconcile all 246 Instagram conversation folders against the 159 existing Instagram records, importing missing threads in batches and preserving each account ID.
 4. Merge verified cross-platform identities into one person folder while keeping each account/number as its own source file. Do not merge first-name-only or shared-number identities without evidence.
 5. Run a final duplicate, extension/platform, timestamp-order, and source-coverage audit; only then mark complete.
+
+
+## Live repository re-check — 2026-12-17 23:25 MT
+
+A new recursive Git tree inspection confirms 65 paths currently named with the `SMS_` prefix. This is a filename count only: it includes Unidentified records, supplemental-only files, and records whose original export filename has not yet been reconciled. It must not be presented as 65 verified unique SMS imports. The archive still contains 158 original SMS exports and 246 Instagram HTML conversations.
+
+The current named-folder continuations for Kaylee and Sarah are **not yet complete source transcripts**: their files currently contain the user-provided newer messages, while the original `Kaylee.txt` and `Sarah.txt` archive exports have not been merged into those files. The earlier note saying they had been consolidated into canonical files describes the intended structure, not completed source reconciliation. Tiffany's file contains the original `Tiffany.txt` export and her continuation. Emily's platform-neutral update remains separate because its source platform has not been established.
+
+No source-complete status is claimed. The next required action is to transfer the actual original archive contents, not merely add filename placeholders or update status notes. Every archive entry must be matched by its exact source filename/account ID and then content-checked.
