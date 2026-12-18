@@ -323,3 +323,18 @@ New original SMS exports added from the supplied `message.zip` in this pass:
 These four transcripts preserve the original export wording, timestamps, repeated messages, and source filename headers. They are new imports, not source-completeness claims. The Kaylee and Sarah originals are still not merged with their user-provided continuations. The Brent export was not copied in this pass because its raw message text contains a personal residential address; publishing that message verbatim to the repository could expose sensitive personal information. It remains in the original uploaded archive.
 
 A fresh tree check after these commits reports 359 total paths under `Conversations/`, including 69 paths with the `SMS_` prefix. This remains a structural count only; it is not a validated archive coverage count.
+
+
+## Additional SMS imports — 2026-12-17 23:26 MT
+
+Five additional original SMS exports are now committed:
+
+- `Aiden/SMS_Aiden.txt.md` (`Aiden.txt`)
+- `Gavyn/SMS_Gavyn.txt.md` (`Gavyn.txt`)
+- `Kylea/SMS_Kylea.txt.md` (`Kylea.txt`)
+- `Emily/SMS_Emily.txt.md` (`Emily.txt`)
+- `Dylan/SMS_Dylan.txt.md` (`Dylan.txt`)
+
+Each file includes the original export filename and the timestamped source transcript. Emily's SMS is now stored in the `Emily/` person folder; this does not resolve which Instagram account, if any, is the same person. The original messages are preserved as supplied, including repeated lines and source typos. One additional source, `Brent.txt`, was intentionally held back because it contains a residential address in a message and should not be published verbatim without a privacy-safe handling decision.
+
+Live tree check after these commits: **361 paths** under `Conversations/`, of which **70 paths` are named with the `SMS_` prefix. These are raw path counts, not verified archive coverage. The 158 SMS archive exports still require exact filename reconciliation and full content comparison.
