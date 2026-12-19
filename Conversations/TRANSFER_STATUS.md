@@ -427,3 +427,49 @@ Structural corrections in this pass:
 - Rechecked the tree: no nested directories below the person/source grouping level and no duplicate basenames remain.
 
 This is a structural cleanup only. It does not certify that the 246 Instagram exports and 158 SMS exports have all been imported or that every transcript has been compared line-by-line against the original ZIP. Alternate renderings retained for audit still require comparison with their exact original archive entry before a source can be marked verified.
+
+
+## Source reconciliation baseline — 2026-12-18
+
+This section supersedes any earlier statement implying that the transfer is complete or that structural checks establish transcript accuracy.
+
+### Authoritative archives
+
+| Archive | SHA-256 | Original source inventory |
+|---|---|---:|
+| `instagram-moohot1-2026-12-16-rvVcL7im.zip` | `7c9703498180ce40d76c607158b4c09d37f6b5a6e891051b8ec81a79911ab349` | 246 distinct chat folders; 247 message HTML files |
+| `message.zip` | `ab60361c70b7554e12766a6cf639acc62162bde170aab8e2993667fb27eec556` | 158 TXT transcripts |
+
+The Instagram count includes inbox and message-request conversations. One chat folder contains more than one message HTML file; those files must be combined in their original chronological order, not treated as separate people.
+
+### Repository snapshot at audit start
+
+- 256 conversation/source records (excluding the three documentation files).
+- 160 files named as Instagram sources.
+- 96 non-Instagram source records.
+- 62 of the Instagram records are currently under `Unidentified/`.
+- 21 non-Instagram records are currently under `Unidentified/`.
+
+### Audit status
+
+**Not yet certified.** These counts expose a substantial inventory gap, but they do not by themselves prove that every remaining export is absent: some SMS exports may be combined group conversations, alternate labels for one contact, or duplicates. Each must be individually reconciled to an exact source archive entry.
+
+No conversation should be marked verified until all of the following have been checked against the original archive entry:
+
+1. Every source message is present exactly once, in correct chronological order.
+2. Sender identity, message text, timestamps, timezone interpretation, and message type are preserved.
+3. Attachments, shared media, reactions, and call/system events are represented or explicitly documented as unsupported/not exported.
+4. The repository file records the exact archive filename and internal ZIP path.
+5. The source archive and entry can be independently identified by the archive SHA-256 and, ideally, an entry-level SHA-256.
+6. Any identity merge across accounts/numbers is evidence-based; uncertain matches stay separate and are listed for review.
+
+### Required next work
+
+- Build a 404-entry source manifest from the two original ZIPs.
+- Match each Instagram folder and SMS TXT filename to exactly one canonical repository file, with explicit statuses: `verified`, `present-needs-comparison`, `missing`, `duplicate-source`, or `identity-review`.
+- Compare full message sequences and metadata, not only names or counts.
+- Import missing source conversations without altering original message text.
+- Correct mismatches and retain a traceable source header in every conversation file.
+- Publish an unresolved identity list for user confirmation.
+
+Previous structural cleanup consolidated some duplicate repository renderings by appending alternate renderings. Those combined files remain **unverified** until the alternate text is reconciled against the original ZIP entry. No claim of transcript-level accuracy is made by the structural audit.
