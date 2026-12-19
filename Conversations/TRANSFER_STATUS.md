@@ -485,3 +485,18 @@ Four additional user-provided conversation updates have been added without inven
 - `Ella/UserProvided_Update_platform_unverified.md`
 
 Emily's previously supplied update remains in `Emily/UserProvided_Update_platform_unverified.md`. These updates are preserved verbatim as supplied, including apparent typos, and are not represented as part of either ZIP export. The four new files increase the current repository record count from 256 to 260; they do not reduce the original-export reconciliation gap.
+
+
+## Transcript completeness defect discovered — 2026-12-18
+
+A direct comparison of the live Emily files with the supplied original archives found a material completeness failure:
+
+- The Instagram export `your_instagram_activity/messages/inbox/emily_1023930949008408/message_1.html` contains **58 message records**. The live tree previously had no transcript for this Instagram account. A new file, `Emily/Instagram_emily_1023930949008408.md`, has now been committed with all 58 records in chronological order and the exact archive path/account ID recorded. This account is not automatically linked to the SMS Emily contact.
+- The original SMS export `Emily.txt` is **86,285 bytes**. The live `Emily/Emily_SMS.md` is only **979 bytes** and contains only a small opening excerpt. It is incomplete and must not be treated as a full transcript.
+- The separate `Emily-1.txt` export remains a different source and must not be merged into `Emily.txt` based only on the shared display name.
+- The live `Kaylee/Kaylee_SMS.md` and `Sarah/Sarah_SMS.md` files contain only the user-provided newer continuations, not the original archive transcripts. The original `Kaylee.txt` (29,514 bytes) and `Sarah.txt` (40,037 bytes) are not yet incorporated into those files.
+- `Tiffany/Tiffany_SMS.md` contains a full-looking export body and a continuation, but still needs exact line-by-line comparison with `Tiffany.txt` (13,683 bytes).
+
+This proves the problem is not limited to Emily. The repository's existing source-file counts and folder structure cannot be used as evidence of completeness. All 404 original archive entries must be checked by exact source path and message count; short live files must be treated as potential truncations until proven otherwise. No existing source should be marked verified based on filename or folder presence alone.
+
+The current execution environment can inspect the original ZIPs and GitHub files, but the available GitHub write interface accepts text content and does not provide a direct bulk ZIP import path. Therefore this pass corrected the missing Emily Instagram transcript and recorded the confirmed SMS truncation defects, but it has **not** yet restored the 86 KB Emily SMS source or the missing Kaylee/Sarah originals. Do not describe the repository as corrected or complete until those source bodies are imported and compared.
