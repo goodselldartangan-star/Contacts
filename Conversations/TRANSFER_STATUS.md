@@ -500,3 +500,27 @@ A direct comparison of the live Emily files with the supplied original archives 
 This proves the problem is not limited to Emily. The repository's existing source-file counts and folder structure cannot be used as evidence of completeness. All 404 original archive entries must be checked by exact source path and message count; short live files must be treated as potential truncations until proven otherwise. No existing source should be marked verified based on filename or folder presence alone.
 
 The current execution environment can inspect the original ZIPs and GitHub files, but the available GitHub write interface accepts text content and does not provide a direct bulk ZIP import path. Therefore this pass corrected the missing Emily Instagram transcript and recorded the confirmed SMS truncation defects, but it has **not** yet restored the 86 KB Emily SMS source or the missing Kaylee/Sarah originals. Do not describe the repository as corrected or complete until those source bodies are imported and compared.
+
+
+## Follow-up validation pass — 2026-12-18
+
+A corrected parser audit has now been committed in `Conversations/SOURCE_EXTRACTION_AUDIT.md`.
+
+Validated counts from the original archives:
+- 246 Instagram chat folders, 247 HTML files, and 62,208 message blocks.
+- All 62,208 Instagram blocks have a sender heading; 77 blocks have no text-body container and require attachment/event review.
+- 158 SMS TXT exports. Their staged copies passed a source-text equality check (UTF-8 BOM/final newline normalization only).
+
+The earlier extraction attempt used incorrect Instagram selectors and is superseded. Do not use its zero-message result.
+
+### Current known incomplete repository files
+
+A fresh read of the live repository confirms:
+- `Emily/Emily_SMS.md` is 977 characters and contains only a tiny excerpt from the 86,285-byte `Emily.txt` source. It is incomplete.
+- `Kaylee/Kaylee_SMS.md` contains only the user-provided update; original `Kaylee.txt` (29,514 bytes) is not incorporated.
+- `Sarah/Sarah_SMS.md` contains only the user-provided update; original `Sarah.txt` (40,037 bytes) is not incorporated.
+- `Tiffany/Tiffany_SMS.md` is 14,724 characters and includes the user-provided update, but needs comparison with the 13,683-byte source before certification.
+- `Emily-1.txt` remains separately staged under `Unidentified`; do not merge it with `Emily.txt` based on the display name alone.
+- The tree currently has 83 files under `Conversations/Unidentified`; these still need source-to-person mapping.
+
+No claim of complete migration or transcript-level certification is made. The source extraction audit is a verified inventory/structure checkpoint; transcript restoration into the existing person folders remains outstanding.
