@@ -473,3 +473,15 @@ No conversation should be marked verified until all of the following have been c
 - Publish an unresolved identity list for user confirmation.
 
 Previous structural cleanup consolidated some duplicate repository renderings by appending alternate renderings. Those combined files remain **unverified** until the alternate text is reconciled against the original ZIP entry. No claim of transcript-level accuracy is made by the structural audit.
+
+
+### User-provided updates preserved separately — 2026-12-18
+
+Four additional user-provided conversation updates have been added without inventing platform, account, or timestamp metadata:
+
+- `Tiffany/UserProvided_Update_platform_unverified.md`
+- `Kaylee/UserProvided_Update_platform_unverified.md`
+- `Sarah/UserProvided_Update_platform_unverified.md`
+- `Ella/UserProvided_Update_platform_unverified.md`
+
+Emily's previously supplied update remains in `Emily/UserProvided_Update_platform_unverified.md`. These updates are preserved verbatim as supplied, including apparent typos, and are not represented as part of either ZIP export. The four new files increase the current repository record count from 256 to 260; they do not reduce the original-export reconciliation gap.
