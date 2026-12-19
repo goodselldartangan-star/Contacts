@@ -403,3 +403,27 @@ Remaining required work:
 A follow-up review identified group chats stored under participant-list or group-title folders. These are not individual people, so they were moved into the shared `Conversations/Group Conversations/` folder. This includes five Instagram group threads and eight SMS group threads. Their original account/source identifiers and transcript contents were preserved. Individual contact folders remain separate; no group thread was split into individual conversations.
 
 The latest recursive tree audit now reports 281 total files under Conversations/: 279 source/update records plus the two documentation files. The 279 records include 160 Instagram-labelled files, 118 SMS-labelled files, and one platform-neutral Emily update. There are 157 non-group folders (including Unidentified) and 13 files in Group Conversations/. There are still no nested folders below person/group folders, no legacy platform prefixes, no malformed .txt_SMS.md names, and no duplicate Instagram account IDs across the current source files. These remain structural counts, not proof that every original archive entry is present or verified.
+
+
+## Structural cleanup — 2026-12-18 (latest)
+
+The repository was re-audited against the requested layout:
+
+```
+Conversations/
+  Person Name/
+    Instagram_<account_name_or_id>.md
+    <phone_number>.md
+    <contact_or_source_label>_SMS.md
+```
+
+Current live tree: 259 files under `Conversations/`, comprising 256 conversation/source records and the three documentation files (`README.md`, `TRANSFER_STATUS.md`, and `IDENTITY_REVIEW.md`). The 256 source records are all directly inside their person, group, or `Unidentified` folder. There are no nested source/platform/account folders and no duplicate source filenames across person folders.
+
+Structural corrections in this pass:
+- Consolidated duplicate repository renderings of the same source into one canonical file, retaining the alternate rendering inside that file for audit rather than discarding its text.
+- Consolidated duplicate phone-number source copies from named folders and `Unidentified/` while retaining both transcript renderings in the canonical file.
+- Consolidated the repeated `Tyler-1.txt` copies into `Tyler (unconfirmed)/Tyler-1_SMS.md`; identity remains unconfirmed and was not merged into another Tyler contact.
+- Preserved the unresolved Joy source separately from Joy Smith.
+- Rechecked the tree: no nested directories below the person/source grouping level and no duplicate basenames remain.
+
+This is a structural cleanup only. It does not certify that the 246 Instagram exports and 158 SMS exports have all been imported or that every transcript has been compared line-by-line against the original ZIP. Alternate renderings retained for audit still require comparison with their exact original archive entry before a source can be marked verified.
