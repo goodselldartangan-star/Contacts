@@ -524,3 +524,22 @@ A fresh read of the live repository confirms:
 - The tree currently has 83 files under `Conversations/Unidentified`; these still need source-to-person mapping.
 
 No claim of complete migration or transcript-level certification is made. The source extraction audit is a verified inventory/structure checkpoint; transcript restoration into the existing person folders remains outstanding.
+
+
+## Incremental source-restoration package progress — 2026-12-18
+
+Additional independently usable restoration packages have been generated from the original archives:
+
+- `Named_SMS_Restoration_Part1.zip`: full original SMS transcripts for Emily, Kaylee, Sarah, and Tiffany, each staged under a person folder and `SMS_<person>.md`. Each transcript is verbatim inside a fenced text block and includes source archive hash and entry name.
+- `Instagram_Restoration_Part1.zip` through `Instagram_Restoration_Part5.zip`: all 246 Instagram chat folders divided into five manageable packages. Each generated Markdown file records the original chat-folder ID, all original HTML entry paths, archive hash, displayed date, sender, and message body.
+- `Conversation_Source_Manifest.zip`: machine-readable manifest of all 404 original source entries.
+- `Conversation_Instagram_Sources.zip` and `Conversation_SMS_Sources.zip`: complete source-extraction packages.
+
+Validation performed for this batch:
+- Instagram inventory: 246 chat folders and 247 HTML entries.
+- Instagram extracted message blocks: 62,208.
+- SMS inventory: 158 TXT files.
+- SMS verbatim-presence validation: 158/158 staged transcript bodies match their original archive entry text.
+- Emily Instagram source: 58 extracted message blocks.
+
+These are local staging artifacts, not GitHub commits. The repository remains **not fully reconciled**. No identity merges are implied. Instagram export extraction preserves the message-block sender/date/body fields and original HTML entry paths; attachment fidelity and special event metadata still require source-level review. Do not mark the source records verified until compared to existing repository files and any media/event details are checked.
